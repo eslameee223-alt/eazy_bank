@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم - Easy Bank</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3">
+    <a class="navbar-brand fw-bold text-warning" href="#">Easy Bank</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">تسجيل الخروج</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Dashboard -->
+  <section class="container my-5">
+    <h2 class="text-center text-primary mb-4">لوحة التحكم</h2>
+
+    <!-- الرصيد -->
+    <div class="card shadow p-4 mb-4 text-center">
+      <h4>الرصيد الحالي</h4>
+      <p class="display-6 text-success fw-bold">25,000 ج.م</p>
+    </div>
+
+    <!-- العمليات -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <i class="fas fa-money-bill-wave fa-2x text-success mb-2"></i>
+          <h5>إيداع</h5>
+          <button class="btn btn-success mt-2">تنفيذ العملية</button>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <i class="fas fa-hand-holding-usd fa-2x text-danger mb-2"></i>
+          <h5>سحب</h5>
+          <button class="btn btn-danger mt-2">تنفيذ العملية</button>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow p-4 text-center">
+          <i class="fas fa-university fa-2x text-warning mb-2"></i>
+          <h5>طلب قرض</h5>
+          <button class="btn btn-warning mt-2">تنفيذ العملية</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- آخر المعاملات -->
+    <div class="card shadow p-4 my-5">
+      <h4 class="mb-3">آخر المعاملات</h4>
+      <table class="table table-bordered">
+        <thead class="table-primary">
+          <tr>
+            <th>التاريخ</th>
+            <th>العملية</th>
+            <th>المبلغ</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-09-20</td>
+            <td>إيداع</td>
+            <td>+ 5000 ج.م</td>
+            <td class="text-success">تم</td>
+          </tr>
+          <tr>
+            <td>2025-09-15</td>
+            <td>سحب</td>
+            <td>- 2000 ج.م</td>
+            <td class="text-success">تم</td>
+          </tr>
+          <tr>
+            <td>2025-09-10</td>
+            <td>سحب</td>
+            <td>- 1000 ج.م</td>
+            <td class="text-danger">مرفوض</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+<!-- الرسم البياني -->
+<div class="card shadow p-4 my-5">
+  <h4 class="mb-3">تحليل المعاملات</h4>
+  <canvas id="transactionsChart" height="100"></canvas>
+</div>
+<!-- dashboard.html -->
+<div class="dashboard-buttons">
+  <button onclick="window.location.href='deposit.html'">الإيداع والسحب</button>
+  <button onclick="window.location.href='loans.html'">القروض</button>
+  <button onclick="window.location.href='cards.html'">إصدار بطاقة ائتمان</button>
+  <button onclick="window.location.href='open-account.html'">فتح حساب جديد</button>
+</div>
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center p-3">
+    <p>© 2025 Easy Bank - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- JS -->
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script src="chart.js"></script>
+</body>
+</html>
